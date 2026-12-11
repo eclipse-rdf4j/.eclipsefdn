@@ -117,6 +117,10 @@ orgs.newOrg('technology.rdf4j', 'eclipse-rdf4j') {
         },
       ],
     },
+    orgs.newRepo('rdf4j-benchmarks') {
+      description: "Benchmarks for Eclipse RDF4J",
+      visibility: "public",
+    },
     orgs.newRepo('rdf4j-doc') {
       allow_merge_commit: true,
       allow_rebase_merge: false,
