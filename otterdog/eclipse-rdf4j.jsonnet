@@ -118,7 +118,22 @@ orgs.newOrg('technology.rdf4j', 'eclipse-rdf4j') {
       ],
     },
     orgs.newRepo('rdf4j-benchmarks') {
+      allow_auto_merge: true,
+      allow_merge_commit: true,
+      dependabot_security_updates_enabled: true,
       description: "Benchmarks for Eclipse RDF4J",
+      has_discussions: true,
+      has_wiki: false,
+      homepage: "https://rdf4j.org/",
+      merge_commit_message: "BLANK",
+      merge_commit_title: "PR_TITLE",
+      squash_merge_commit_title: "PR_TITLE",
+      topics+: [
+        "benchmarks",
+        "java",
+        "rdf",
+        "sparql",
+      ],
       visibility: "public",
     },
     orgs.newRepo('rdf4j-doc') {
